@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Task1/Task1.csproj" />
+  <Project Path="Task2/Task2.csproj" Id="71b9e061-d24e-4113-af55-a2a49da7a34b" />
+  <Project Path="Task3/Task3.csproj" Id="ca855396-9ce0-4943-8ca5-fed44ab3af5e" />
+  <Project Path="Task4/Task4.csproj" Id="9bb416c7-2166-4157-9ea5-cba1bfbd6510" />
+  <Project Path="Task5/Task5.csproj" Id="86ae8c92-1177-4f34-b1ea-92b5e8b938e2" />
+  <Project Path="Task6/Task6.csproj" Id="1c656141-6d6e-4bc9-a39f-530ca31744d3" />
+  <Project Path="Task7/Task7.csproj" Id="e4fd45b8-239e-4c24-924b-396c0af362e5" />
+</Solution>

@@ -1,0 +1,41 @@
+Part 2: OOP Principles (Encapsulation)
+
+Fundamental Concepts
+     Classes and Objects:
+
+        Class: Template defining structure and capabilities
+
+        Object: Concrete instance with actual data and behavior
+
+Encapsulation Principle:
+Bundles data and operations into single units while controlling external access to internal components.
+
+Implementation Examples
+Example 1: Secure Banking System
+
+public class BankAccount
+{
+    private decimal _balance;  // Hidden internal state
+    
+    // Controlled access through methods
+    public void Deposit(decimal amount) 
+    { 
+        if (amount > 0) _balance += amount; 
+    }
+    public decimal GetBalance() => _balance;  // Read-only access
+}
+Example 2: Academic Management
+
+
+public class Student
+{
+    private List<int> _grades = new();  // Protected data
+    
+    // Managed modification through validation
+    public void AddGrade(int grade)
+    {
+        if (grade >= 0 && grade <= 100) 
+            _grades.Add(grade);
+    }
+    public double GetAverage() => _grades.Average();
+}
